@@ -1,0 +1,9 @@
+{
+ "theme": "limewire",
+ "id": "shell-limewire",
+ "label": "Turbo Lime PRO",
+ "limits": {
+  "wall": 1000,
+  "lime": 280
+ }
+}
